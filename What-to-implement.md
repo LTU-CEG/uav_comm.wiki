@@ -1,6 +1,6 @@
 ## TL;DR  - example implementation
 
-Here you can find a fully functional [example implementation for the KFly UAV Control System](https://github.com/korken89/uav_comm/tree/kfly_support).
+Here you can find a fully functional [example implementation for the KFly UAV Control System](https://github.com/ltu+ceg/uav_comm/tree/kfly_support).
 
 # Subscribers To Implement
 
